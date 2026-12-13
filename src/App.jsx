@@ -5,6 +5,8 @@ import gymAppImage from './assets/Screenshot 2026-01-22 134012.png'
 import dungeonImage from './assets/dungeon.png'
 import demoVideo from './assets/Demo4Video.mp4'
 import resumePdf from './assets/JacobONeillResume.pdf'
+import EUReCAImage from './assets/EUReCAHub.png'
+import n8nImage from './assets/n8n.png'
 
 function App() {
   const [isModalOpen, setIsModalOpen] = useState(false)
@@ -121,7 +123,7 @@ function App() {
                 <h1>Jacob O'Neill</h1>
                 <p className="subtitle">Full Stack Developer</p>
                 <p className="description">
-                  I am a student at Iowa State University pursuing a degree in software engineering, with minors in Applied Artificial Intelligence and Artificial Intelligence.
+                  I am a student at Iowa State University pursuing a degree in Software Engineering, with minors in Applied Artificial Intelligence and Artificial Intelligence.
                   I am currently in my fourth year of college. With 7 years of coding experience, I have honed my skills in becoming a full stack developer.
                   I love learning and adding more to my skill set.
                 </p>
@@ -144,10 +146,12 @@ function App() {
                 <h3>Programming Languages</h3>
                 <div className="skill-tags">
                   <span className="skill-tag">C</span>
+                  <span className="skill-tag">C#</span>
                   <span className="skill-tag">C++</span>
                   <span className="skill-tag">Java</span>
                   <span className="skill-tag">Python</span>
                   <span className="skill-tag">JavaScript</span>
+                  <span className="skill-tag">Visual Basic</span>
                 </div>
               </div>
               <div className="skill-category">
@@ -160,18 +164,33 @@ function App() {
                 </div>
               </div>
               <div className="skill-category">
-                <h3>Databases</h3>
+                <h3>Databases & APIs</h3>
                 <div className="skill-tags">
                   <span className="skill-tag">MongoDB</span>
                   <span className="skill-tag">MySQL</span>
+                  <span className="skill-tag">REST APIs</span>
+                  <span className="skill-tag">JSON</span>
                 </div>
               </div>
               <div className="skill-category">
                 <h3>Development Tools</h3>
                 <div className="skill-tags">
                   <span className="skill-tag">Android Studio</span>
+                  <span className="skill-tag">Azure DevOps</span>
                   <span className="skill-tag">Git</span>
+                  <span className="skill-tag">GitHub</span>
                   <span className="skill-tag">VS Code</span>
+                  <span className="skill-tag">Unity</span>
+                </div>
+              </div>
+              <div className="skill-category">
+                <h3>AI & Machine Learning</h3>
+                <div className="skill-tags">
+                  <span className="skill-tag">n8n</span>
+                  <span className="skill-tag">KNIME</span>
+                  <span className="skill-tag">LM Studio</span>
+                  <span className="skill-tag">LLMs</span>
+                  <span className="skill-tag">AI Workflow Automation</span>
                 </div>
               </div>
             </div>
@@ -189,7 +208,7 @@ function App() {
                   <h3>Student - Iowa State University</h3>
                   <p className="timeline-date">August 2023 - May 2027</p>
                   <p>Currently pursuing a degree in Software Engineering, with minors in Applied Artificial Intelligence and Artificial Intelligence.
-                    Projected to graduate in 2027 with a Bachelor of Science in Computer Science.
+                    Projected to graduate in 2027 with a Bachelor of Science in Software Engineering.
                     Current GPA: 2.91. Dean's List, Spring 2026 (3.73 GPA).
                     Have taken courses in software engineering, data structures, and algorithms.</p>
                 </div>
@@ -199,10 +218,10 @@ function App() {
                 <div className="timeline-content">
                   <h3>Co-Lead Developer - Desi Eats</h3>
                   <p className="timeline-date">January 2025 - Present</p>
-                  <p>Developed core backend functionality and page navigation for Desi Eats’ production website.
-                       Built an interactive meal customization system allowing users to select ingredients and adjust quantities dynamically.
-                       Assisted with calorie tracking display and menu data flow.
-                       Contributed to a platform receiving hundreds of monthly visits and ranking #1 on Google for “Desi Eats”!</p>
+                  <p>Co-lead development of a customer-facing React web application, building responsive interfaces and improving website functionality. Developed 
+                    an interactive meal customization system that allows customers to select ingredients and adjust quantities dynamically. Engineered a calorie 
+                    tracking and calculation tool used by customers to monitor nutritional information. Contributed to website improvements associated with increased 
+                    traffic and user engagement.</p>
                   <a href="https://www.desieatsus.com/" target="_blank" rel="noopener noreferrer" className="project-link timeline-project-link">View Project →</a>
                 </div>
               </div>
@@ -213,12 +232,10 @@ function App() {
                   <p className="timeline-location">Remote</p>
                   <p className="timeline-date">June 2025 - August 2025</p>
                   <ul>
-                    <p>Collaborated across engineering teams to complete development tasks throughout the full software lifecycle.
-                     Learned and applied workflow practices using task boards, branches, code reviews, and CI/CD pipelines.
-                     Created feature branches, implemented changes, merged pull requests, and monitored automated pipelines.
-                     Wrote and executed tests to validate functionality and prevent regressions.
-                     Shadowed senior developers to understand company architecture, deployment flow, and daily engineering operations.
-                     Independently completed assigned development tasks while coordinating with teammates for integration.</p>
+                    <p>Modified existing Visual Basic applications and implemented software changes while collaborating with senior developers. Used Azure DevOps to 
+                      manage development tasks, create feature branches, submit pull requests, and participate in code reviews. Wrote and fixed software tests to validate 
+                      functionality, identify issues, and prevent regressions. Worked with CI/CD pipelines to monitor automated builds and support software integration and 
+                      deployment workflows.</p>
                   </ul>
                 </div>
               </div>
@@ -240,13 +257,16 @@ function App() {
           <div className="container">
             <h2 className="section-title">Projects</h2>
             <div className="projects-grid">
+              
+              
+              
               <div className="project-card">
                 <div className="project-image-wrapper">
                   <img src="https://placehold.co/600x400/4f46e5/e0e7ff?text=NHL+Draft+Simulation" alt="NHL Draft Simulation Game" className="project-image" />
                 </div>
                 <div className="project-content">
                   <h3>NHL Draft Simulation Game</h3>
-                  <p className="project-date">Python Game</p>
+                  <p className="project-date">Fall 2022</p>
                   <p>Developed an interactive Python-based NHL career simulation game featuring drafting, team dynamics, and in-game decision making. Implemented a probability-based scoring system influencing shot success and game outcomes. Designed player choice mechanics affecting team chemistry and performance over time. Built a dialogue and interview system where user responses impacted draft position and team relationships. Created season progression with awards, championships, and career outcomes.</p>
                   <div className="project-tags">
                     <span className="project-tag">Python</span>
@@ -256,6 +276,9 @@ function App() {
                   </div>
                 </div>
               </div>
+              
+              
+              
               <div className="project-card">
                 <div className="project-image-wrapper">
                   <img src={gymAppImage} alt="Gym and Training App - Calorie Tracker Interface" className="project-image gym-app-image" />
@@ -276,6 +299,10 @@ function App() {
                   </button>
                 </div>
               </div>
+             
+             
+             
+             
               <div className="project-card">
                 <div className="project-image-wrapper">
                   <img src={dungeonImage} alt="Dungeon Game" className="project-image" />
@@ -292,6 +319,45 @@ function App() {
                   </div>
                 </div>
               </div>
+
+
+              <div className="project-card">
+                <div className="project-image-wrapper">
+                  <img src={EUReCAImage} alt="EUReCA Harness" className="project-image" />
+                </div>
+                <div className="project-content">
+                  <h3>EUReCA Minigame Development Harness</h3>
+                  <p className="project-date">Fall 2026</p>
+                  <p>Developed a Unity-based sandbox testing environment that allows developers to run minigames independently of production player data. Integrated mock player data, simulated Research Link functionality, and local JSON-based data logging to support isolated testing. Implemented functionality to record player interactions and research events. Collaborated with a five-person development team, helping debug integration issues and combine individual components into a working system.</p>
+                  <div className="project-tags">
+                    <span className="project-tag">C#</span>
+                    <span className="project-tag">Unity</span>
+                    <span className="project-tag">JSON</span>
+                    <span className="project-tag">Software Testing</span>
+                  </div>
+                </div>
+              </div>
+
+              <div className="project-card">
+                <div className="project-image-wrapper">
+                  <img src={n8nImage} alt="n8n" className="project-image" />
+                </div>
+                <div className="project-content">
+                  <h3>AI Study Assistant & Workflow Automation</h3>
+                  <p className="project-date">Fall 2026</p>
+                  <p>Developed an AI-powered study assistant using n8n to automate the creation of study materials from educational content. Integrated large language model capabilities into an automated workflow to process information and generate organized learning resources. Designed the workflow to reduce manual preparation and make study materials easier to create and review.</p>
+                  <div className="project-tags">
+                    <span className="project-tag">n8n</span>
+                    <span className="project-tag">AI</span>
+                    <span className="project-tag">LLMs</span>
+                    <span className="project-tag">Workflow Automation</span>
+                  </div>
+                </div>
+              </div>
+
+
+
+
             </div>
           </div>
         </section>
