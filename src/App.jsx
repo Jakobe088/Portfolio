@@ -1,10 +1,10 @@
 import { useState, useEffect } from 'react'
 import './style.css'
-import profileImage from './assets/profile.JPG'
+import profileImage from './assets/JacobPicture.JPG'
 import gymAppImage from './assets/Screenshot 2026-01-22 134012.png'
 import dungeonImage from './assets/dungeon.png'
 import demoVideo from './assets/Demo4Video.mp4'
-import resumePdf from './assets/2026Resume.pdf'
+import resumePdf from './assets/JacobONeillResume.pdf'
 
 function App() {
   const [isModalOpen, setIsModalOpen] = useState(false)
