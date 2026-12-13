@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import './style.css'
-import profileImage from './assets/JacobPicture.JPG'
+import profileImage from './assets/JacobPicture.jpg'
 import gymAppImage from './assets/Screenshot 2026-01-22 134012.png'
 import dungeonImage from './assets/dungeon.png'
 import demoVideo from './assets/Demo4Video.mp4'
